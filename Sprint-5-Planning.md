@@ -4,5 +4,6 @@
 
 *Test and finalize the GUI (Luca)
 
-*Test and ensure all systems work as expected when integrated (All).
+*Test and ensure all systems work as expected when integrated (All)
+
 *Create a report documenting our research
