@@ -1,6 +1,3 @@
-Certainly! Below is the content formatted into well-structured Markdown:
-
----
 
 ## User Story Test Cases
 
@@ -35,7 +32,3 @@ Certainly! Below is the content formatted into well-structured Markdown:
 1. Resolving cracking method issues.
 2. Integrating the frontend with the backend fully.
 3. Test terminal button order bug.
-
----
-
-Feel free to adjust the headings or formatting according to your preferences.
